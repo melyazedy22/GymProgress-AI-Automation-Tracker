@@ -1,4 +1,5 @@
 # FitWave – Smart Gym Management System with AI Agents
+![Uploading image.jpeg…]()
 
 FitWave is an AI-powered gym assistant for members. A member creates an account, builds a fitness profile, generates personalized weekly **workout plans** and Egyptian-friendly **meal plans** (with optional calorie/macro estimates), and evaluates **progressive overload & recovery readiness** for dumbbell biceps sessions. All generated plans and overload evaluations are saved in **Supabase** so members can review their history anytime.
 
